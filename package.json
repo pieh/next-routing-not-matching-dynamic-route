@@ -1,0 +1,18 @@
+{
+  "name": "next-routing-not-matching-dynamic-route",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "next build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@next/routing": "^16.2.0-canary.14",
+    "next": "^16.2.0-canary.14",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
